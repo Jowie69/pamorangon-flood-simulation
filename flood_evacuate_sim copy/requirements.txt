@@ -1,0 +1,7 @@
+flask
+flask-cors
+mesa
+networkx
+shapely
+gunicorn
+numpy
